@@ -1,0 +1,10 @@
+wat ik heb geleerd:
+
+branches aanmaken
+samenwerken in een terminal
+web kunne hosten
+
+wat ik wil leren:
+
+meer over databases leren 
+meer om kunnen gaan met PHP
