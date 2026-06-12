@@ -1,0 +1,9 @@
+1-git clone pull gebruiken 
+2-samenwerken via github
+3conflicten oplossen 
+
+Wat wil ik nog leren :
+
+Hoe kan ik database koppelen
+meer  met php leren 
+
